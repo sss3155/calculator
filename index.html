@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <script src="https://code.jquery.com/jquery-3.2.1.js" integrity="sha256-DZAnKJ/6XZ9si04Hgrsxu/8s717jcIzLy3oi35EouyE=" crossorigin="anonymous"></script>  
+    <link rel="stylesheet" href="main.css">
+    <title>電卓</title>
+  </head>
+
+  <body>
+    <div class="display">
+        <input type="text-area" id="input">
+    </div>
+    <div class="buttons">
+        <span class="button-first">
+            <button type="button" class="number button" id="number7" onclick="clac(this)" value="7">7</button>
+            <button type="button" class="number button" id="number8" onclick="clac(this)"  value="8">8</button>
+            <button type="button" class="number button" id="number9" onclick="clac(this)"  value="9">9</button>
+            <button type="button" class="operator button" id="pls" onclick="operator(this) " value="+">+</button>
+        </span>
+        <span class="button-second">
+            <button type="button" class="number button" id="number4" onclick="clac(this)"  value="4">4</button>
+            <button type="button" class="number button" id="number5" onclick="clac(this)"  value="5">5</button>
+            <button type="button" class="number button" id="number6" onclick="clac(this)"  value="6">6</button>
+            <button type="button" class="operator button" id="mins" onclick="operator(this)"  value="-">-</button>
+        </span>
+        <span class="button-third">
+            <button type="button" class="number button" id="number1" onclick="clac(this)"  value="1">1</button>
+            <button type="button" class="number button" id="number2" onclick="clac(this)"  value="2">2</button>
+            <button type="button" class="number button" id="number3" onclick="clac(this)"  value="3">3</button>
+            <button type="button" class="operator button" id="remainder" onclick="operator(this)"  value="*">*</button>
+        </span>
+        <span class="button-fourth">
+            <button type="button" class="number button" id="number0" onclick="clac(this)"  value="0">0</button>
+            <button type="button" class="number button" id="number00" onclick="clac(this)"  value="00">00</button>
+            <button type="button" class="operator button" id="dot" onclick="operator(this)"  value=".">.</button>
+            <button type="button" class="operator button" id="divide" onclick="operator(this)"  value="/">/</button>
+        </span>
+        <span class="button-fifth">
+            <button type="button" class="operator button" id="allclear" onclick="clac(this)"  value="CA">CA</button>
+            <button type="button" class="operator button" id="equal" onclick="result(this)"  value="=">=</button>
+        </span>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
