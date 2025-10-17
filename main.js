@@ -1,5 +1,5 @@
-var input=document.getElementById('input');
-var btn=document.getElementsByClassName('button');
+let input=document.getElementById('input');
+let btn=document.getElementsByClassName('button');
 
 function clac(target){
  if(target.value=="CA"){
@@ -35,7 +35,7 @@ function operator(target){
     }
 }
 $(function(){
-    var btn=$('button');
+    let btn=$('button');
     btn.click(function(){
      btn.removeClass('active');
      $(this).addClass('active');
